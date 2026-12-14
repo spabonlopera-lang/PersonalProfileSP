@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sebastian Pabon Lopera: Senior Engagement Officer</title>
+<meta name="claude:search" content="Personal application page for Sebastian Pabon Lopera, applying for the Senior Engagement Officer role at Cairns Regional Council. It maps his experience in events, content, communications and stakeholder engagement to the advertised criteria, with a career timeline and links to his work. Dark hero with gold accents; also described as an about me or portfolio page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#0d0d0c; --black-2:#161613;
+    --paper:#faf9f5; --panel:#f1efe8; --line:#e0ddd2;
+    --ink:#1c1b17; --grey:#6b6a62; --body:#3d3c31;
+    --gold:#c9a200; --gold-deep:#8a6f00;
+    --max:1040px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; font-family:'Inter',system-ui,sans-serif; background:var(--paper); color:var(--ink); -webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif; letter-spacing:-0.01em;}
+  a{color:inherit;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+
+  .hero{
+    background: radial-gradient(ellipse 900px 500px at 78% -10%, rgba(201,162,0,0.16), transparent 60%),
+                linear-gradient(180deg,#111110 0%, var(--black) 70%);
+    color:#f2f1ea; position:relative; overflow:hidden; padding:72px 0 0;
+  }
+  .hero::before{
+    content:""; position:absolute; inset:0;
+    background-image:repeating-linear-gradient(115deg, rgba(201,162,0,0.08) 0 1px, transparent 1px 92px);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;}
+  .kicker{font-size:13px; color:var(--gold); font-weight:600; margin:0 0 18px;}
+  .hero h1{font-size:clamp(34px,5.4vw,54px); line-height:1.05; margin:0 0 14px; font-weight:700;}
+  .hero p.role{font-size:clamp(16px,2vw,19px); color:#c9c7ba; margin:0 0 34px; max-width:52ch;}
+  .contact-row{display:flex; flex-wrap:wrap; gap:10px 26px; font-size:14px; color:#d8d6c9; padding-bottom:44px; border-bottom:1px solid rgba(255,255,255,0.1);}
+  .contact-row>*{margin-right:22px;}
+  .contact-row a{text-decoration:none;}
+  .contact-row a:hover{color:var(--gold);}
+
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:rgba(255,255,255,0.08);}
+  .stat{background:var(--black); padding:30px 22px 32px;}
+  .stat .num{font-family:'Space Grotesk',sans-serif; font-size:clamp(26px,3.4vw,38px); font-weight:700; color:var(--gold); line-height:1;}
+  .stat .lbl{margin-top:10px; font-size:13px; color:#b9b7aa; line-height:1.4;}
+
+  section{padding:76px 0;}
+  .section-head{display:flex; align-items:baseline; gap:18px; margin-bottom:36px;}
+  .section-head .section-num{margin-right:18px;}
+  .section-num{font-family:'Space Grotesk',sans-serif; color:var(--gold-deep); font-weight:600; font-size:14px;}
+  .section-head h2{font-size:clamp(22px,2.6vw,30px); margin:0; font-weight:600;}
+  .rule{height:1px; background:var(--line); border:0; margin:0;}
+
+  .profile-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:start;}
+  .profile-grid p{font-size:17px; line-height:1.7; color:var(--body); margin:0 0 16px;}
+  .side-note{background:var(--panel); border-left:3px solid var(--gold); padding:20px 22px; font-size:14.5px; color:var(--grey); line-height:1.6;}
+  .side-note strong{color:var(--ink);}
+
+  .value-grid{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line);}
+  .value-card{background:var(--paper); padding:26px 26px;}
+  .value-card h3{font-size:17px; margin:0 0 8px; font-weight:600; color:var(--ink);}
+  .value-card .tag{display:block; font-family:'Inter',sans-serif; font-weight:600; font-size:11.5px; letter-spacing:.03em; text-transform:uppercase; color:var(--gold-deep); margin-bottom:8px;}
+  .value-card p{margin:0; font-size:14.5px; color:var(--body); line-height:1.6;}
+
+  .tl{position:relative; padding-left:26px;}
+  .tl::before{content:""; position:absolute; left:5px; top:6px; bottom:6px; width:1px; background:var(--line);}
+  .tl-item{position:relative; padding-bottom:44px;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-dot{position:absolute; left:-26px; top:4px; width:11px; height:11px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px var(--paper), 0 0 0 5px var(--line);}
+  .tl-item.current .tl-dot{background:var(--ink);}
+  .tl-date{font-size:12.5px; color:var(--gold-deep); font-weight:600; text-transform:uppercase; letter-spacing:.04em; margin-bottom:4px;}
+  .tl-role{font-family:'Space Grotesk',sans-serif; font-size:19px; font-weight:600;}
+  .tl-org{color:var(--grey); font-size:14px; margin:2px 0 12px;}
+  .tl-points{margin:0; padding-left:18px; color:var(--body); font-size:14.5px; line-height:1.65;}
+  .tl-points li{margin-bottom:6px;}
+  .tl-points b{color:var(--ink);}
+
+  .media{background:var(--black); color:#efeee6; border-radius:2px; padding:38px 40px; display:grid; grid-template-columns:1fr auto; gap:30px; align-items:center;}
+  .media h3{margin:0 0 10px; font-size:20px; color:var(--gold);}
+  .media p{margin:0; font-size:14.5px; line-height:1.6; color:#cfcdc0; max-width:58ch;}
+  .media a.watch{display:inline-block; margin-top:14px; font-size:13.5px; font-weight:600; color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(201,162,0,0.5); padding-bottom:2px;}
+  .media .badge{font-size:12px; color:var(--gold); border:1px solid rgba(201,162,0,0.5); padding:6px 14px; border-radius:999px; white-space:nowrap;}
+
+  .proposal-cta{background:var(--panel); border:1px solid var(--line); padding:32px 36px; display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap;}
+  .proposal-cta h3{margin:0 0 6px; font-size:19px;}
+  .proposal-cta p{margin:0; font-size:14.5px; color:var(--grey); max-width:52ch;}
+  .proposal-cta a{background:var(--ink); color:var(--paper); text-decoration:none; padding:12px 22px; font-size:13.5px; font-weight:600; border-radius:2px; white-space:nowrap;}
+  .proposal-cta a:hover{background:var(--gold-deep);}
+
+  .edu-list{display:grid; gap:14px;}
+  .edu-item{display:grid; grid-template-columns:1fr auto; gap:10px; padding:16px 0; border-top:1px solid var(--line); font-size:15px;}
+  .edu-item:last-of-type{border-bottom:1px solid var(--line);}
+  .edu-item .deg{font-weight:600;}
+  .edu-item .inst{color:var(--grey); font-size:13.5px; margin-left:14px;}
+  .langs{margin-top:22px; font-size:14px; color:var(--grey);}
+  .langs b{color:var(--ink);}
+
+  footer{background:var(--black); color:#d8d6c9; padding:56px 0 40px;}
+  footer h2{color:#f5f3ec; font-size:26px; margin:0 0 10px;}
+  footer p{color:#a9a79a; font-size:15px; margin:0 0 26px; max-width:48ch;}
+  .footer-links{display:flex; flex-wrap:wrap; gap:24px; font-size:14px;}
+  .footer-links>*{margin-right:24px;}
+  .footer-links a{text-decoration:none; color:var(--gold); border-bottom:1px solid rgba(201,162,0,0.35); padding-bottom:2px;}
+  .fine{margin-top:40px; font-size:12px; color:#6f6e63;}
+
+  @media (max-width:760px){
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .profile-grid{grid-template-columns:1fr;}
+    .value-grid{grid-template-columns:1fr;}
+    .media{grid-template-columns:1fr;}
+    .proposal-cta{flex-direction:column; align-items:flex-start;}
+  }
+
+  :root{box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:light;}
+  html{scroll-padding-top:env(safe-area-inset-top,0px);}
+  body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); background:var(--black); z-index:10;}
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){color-scheme:dark; --paper:#121210; --panel:#1b1b17; --line:#2e2d27; --ink:#f1efe6; --grey:#a3a195; --body:#cfcdc0; --gold-deep:#d9b52a;}
+  }
+  :root[data-theme="dark"]{color-scheme:dark; --paper:#121210; --panel:#1b1b17; --line:#2e2d27; --ink:#f1efe6; --grey:#a3a195; --body:#cfcdc0; --gold-deep:#d9b52a;}
+</style></head><body>
+<header class="hero"><div class="wrap hero-inner">
+<p class="kicker">Application: Senior Engagement Officer, Cairns Regional Council (Requisition 1410)</p>
+<h1>Sebastian Pabon Lopera</h1>
+<p class="role">Experience in stakeholder engagement, events, content and communications, turning complex information into plain language for people at every level.</p>
+<div class="contact-row"><span>Cairns, QLD 4870</span><a href="tel:0424412245">0424 412 245</a><a href="mailto:spabon.lopera@gmail.com">spabon.lopera@gmail.com</a><a href="https://linkedin.com/in/sebastianpabonl" target="_blank" rel="noopener">linkedin.com/in/sebastianpabonl</a></div>
+</div>
+<div class="stats">
+<div class="stat"><div class="num">7+</div><div class="lbl">Years across higher education, customer service and talent acquisition</div></div>
+<div class="stat"><div class="num">25</div><div class="lbl">Team members led in a high-volume service environment</div></div>
+<div class="stat"><div class="num">12+</div><div class="lbl">Concurrent roles coordinated in one recruitment cycle</div></div>
+<div class="stat"><div class="num">2</div><div class="lbl">SEED Mentoring cohorts as mentor</div></div>
+</div></header>
+<main class="wrap">
+<section id="profile"><div class="section-head"><span class="section-num">01</span><h2>Profile</h2></div>
+<div class="profile-grid"><div>
+<p>I’m an engagement, communications and recruitment professional with 7+ years across higher education, customer service, talent acquisition and hospitality. I work with hiring managers, senior leaders, candidates and specialist teams across multiple states, turning policy, process and role information into clear guidance for people with different levels of subject knowledge.</p>
+<p>Alongside my role, I help deliver Leadership Lounge events with the CEO, Learning and Development and Campus Operations, produce internal communications content, and created the Your Career @ TUA YouTube channel. Earlier, I led a student contact centre team of up to 25 and managed design and multimedia projects for clients in Colombia.</p>
+</div><div class="side-note"><strong>Why this role:</strong> I live in Cairns. My experience is in higher education and customer-facing work rather than local government, and I would bring the engagement, events, content and communication skills I have built there to work that serves the community I live in.</div></div></section>
+<hr class="rule">
+<section id="criteria"><div class="section-head"><span class="section-num">02</span><h2>How my experience maps to the role</h2></div>
+<div class="value-grid">
+<div class="value-card"><span class="tag">Engagement, events and promotion</span><h3>Events and content</h3><p>Leadership Lounge events, podcast-style internal communications videos, and the Your Career @ TUA YouTube channel.</p></div>
+<div class="value-card"><span class="tag">Plain-language communication</span><h3>Translating information</h3><p>Employment policy, recruitment data and process information turned into clear guidance, in conversation, in writing and on video.</p></div>
+<div class="value-card"><span class="tag">Research and analysis</span><h3>Data and improvement</h3><p>Recruitment KPIs and trends, a goals progress dashboard for my manager, and Power Automate workflows that reduce manual administration.</p></div>
+<div class="value-card"><span class="tag">Competing priorities</span><h3>Judgement under load</h3><p>A national role supporting shared services and academic faculties, with concurrent vacancies and compliance requirements.</p></div>
+<div class="value-card"><span class="tag">Stakeholders at all levels</span><h3>Students to the CEO</h3><p>Sensitive enquiries on fees, results and academic concerns de-escalated into constructive outcomes, and regular work with senior leaders.</p></div>
+<div class="value-card"><span class="tag">Collaboration</span><h3>Across teams</h3><p>Faculties, technical specialists, L&amp;D and Campus Operations, plus coaching a team of up to 25 and mentoring through SEED.</p></div>
+</div></section>
+<hr class="rule">
+<section id="experience"><div class="section-head"><span class="section-num">03</span><h2>Experience</h2></div><div class="tl">
+<div class="tl-item current"><div class="tl-dot"></div><div class="tl-date">Jul 2023 to Present</div><div class="tl-role">Talent Acquisition Advisor</div><div class="tl-org">Torrens University Australia, national role across shared services and academic faculties</div><ul class="tl-points"><li>Partner with hiring managers, senior leaders, candidates and specialist teams to achieve clear, timely outcomes.</li><li>Coordinated a Teaching Fellow cycle across more than a dozen concurrent roles, with pipeline updates to P&amp;C and leadership and process communications to hiring managers.</li><li>Build workflows and automations in Power Automate and present improvement proposals with clear benefits.</li></ul></div>
+<div class="tl-item"><div class="tl-dot"></div><div class="tl-date">Jun 2021 to Jul 2023</div><div class="tl-role">Talent Acquisition Coordinator</div><div class="tl-org">Torrens University Australia</div><ul class="tl-points"><li>Coordinated high-volume recruitment campaigns and concurrent vacancies, maintaining accuracy and compliance.</li><li>Improved ATS workflows to strengthen data quality and team efficiency.</li></ul></div>
+<div class="tl-item"><div class="tl-dot"></div><div class="tl-date">Nov 2019 to Jun 2021</div><div class="tl-role">Senior Customer Service Agent, Team Leader &amp; 2IC Duties</div><div class="tl-org">Torrens University Australia, student contact centre</div><ul class="tl-points"><li>Led day-to-day service delivery for a team of up to 25 through coaching, quality assurance and escalation guidance.</li><li>Handled sensitive student enquiries, de-escalating issues before formal complaints.</li></ul></div>
+<div class="tl-item"><div class="tl-dot"></div><div class="tl-date">2018 to 2019</div><div class="tl-role">Purchasing and Receiving Officer / Project Coordinator</div><div class="tl-org">Mayfair Hotel</div><ul class="tl-points"><li>Standardised processes, reducing ordering inefficiencies by 30%.</li></ul></div>
+<div class="tl-item"><div class="tl-dot"></div><div class="tl-date">2015 to 2017</div><div class="tl-role">Multimedia Engineer and Project Lead</div><div class="tl-org">Impocol and Tiempo de Cine, Colombia</div><ul class="tl-points"><li>Managed and created design and multimedia projects as project lead.</li><li>Worked directly with clients and ran feedback and outcome meetings.</li></ul></div>
+</div></section>
+<hr class="rule">
+<section id="media"><div class="section-head"><span class="section-num">04</span><h2>Events, content and community</h2></div>
+<div class="value-grid" style="margin-bottom:28px;">
+<div class="value-card"><span class="tag">Events</span><h3>Leadership Lounge</h3><p>Working with the CEO, L&amp;D and Campus Operations on content, event organisation and production, online and in person.</p></div>
+<div class="value-card"><span class="tag">Coaching</span><h3>SEED Mentoring</h3><p>Mentor across two consecutive cohorts at Torrens.</p></div>
+</div>
+<div class="media"><div><h3>Your Career @ TUA on YouTube</h3><p>A channel I created for Torrens to attract talent to the university. I recorded and produced several episodes myself.</p><a class="watch" href="https://www.youtube.com/@yourcareertua" target="_blank" rel="noopener">Watch the channel &rarr;</a></div><span class="badge">Created &amp; produced</span></div></section>
+<hr class="rule">
+<section id="education"><div class="section-head"><span class="section-num">05</span><h2>Education and requirements</h2></div>
+<div class="edu-list">
+<div class="edu-item"><span class="deg">Master of Business Administration</span><span class="inst">Torrens University Australia</span></div>
+<div class="edu-item"><span class="deg">Master of Global Project Management (Advanced)</span><span class="inst">Torrens University Australia</span></div>
+<div class="edu-item"><span class="deg">Bachelor of Multimedia Engineering</span><span class="inst">Universidad Militar Nueva Granada</span></div>
+<div class="edu-item"><span class="deg">Master Practitioner in NLP</span><span class="inst">NeuroWorking / Andres Bravo</span></div></div>
+<div class="langs"><b>Licence and clearances:</b> Full Queensland driver’s licence (automatic). Willing and able to obtain a Queensland Blue Card. &nbsp;·&nbsp; <b>Languages:</b> Spanish (native), English (fluent)</div></section>
+</main>
+<footer><div class="wrap"><h2>Let’s talk.</h2><p>I would welcome the chance to bring this engagement and communications experience to the Engagement Team.</p>
+<div class="footer-links"><a href="mailto:spabon.lopera@gmail.com">spabon.lopera@gmail.com</a><a href="tel:0424412245">0424 412 245</a><a href="https://linkedin.com/in/sebastianpabonl" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@yourcareertua" target="_blank" rel="noopener">YouTube</a></div>
+<div class="fine">Sebastian Pabon Lopera, Cairns, QLD</div></div></footer>
+</body></html>
